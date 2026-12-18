@@ -7,7 +7,6 @@ summary: "Why cloud-first AI advice can reflect unequal experimentation budgets,
 image: assets/images/the-problem-with-just-use-the-cloud-hero.png
 ---
 
-![A luminous cloud architecture connected to independent nodes](/assets/images/the-problem-with-just-use-the-cloud-hero.png)
 
 *Published December 18, 2026. Model capabilities, provider policies, prices, and benchmark standings change; examples and cited comparisons reflect the dates stated in the text.*
 

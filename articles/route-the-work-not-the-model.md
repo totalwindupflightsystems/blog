@@ -7,7 +7,6 @@ summary: "A practical four-role framework for routing AI work, building foundati
 image: assets/images/route-the-work-not-the-model-hero.png
 ---
 
-![Interlocking geometric forms connect to build a larger structure](/assets/images/route-the-work-not-the-model-hero.png)
 
 *Published December 18, 2026. Model capabilities, provider policies, prices, and benchmark standings change; examples and cited comparisons reflect the dates stated in the text.*
 
