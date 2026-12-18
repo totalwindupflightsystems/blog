@@ -16,6 +16,16 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://discontinuousmind.com/post/route-the-work-not-the-model</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://discontinuousmind.com/post/the-problem-with-just-use-the-cloud</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://discontinuousmind.com/post/the-label-is-not-the-person</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
